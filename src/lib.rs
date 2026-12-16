@@ -1,8 +1,6 @@
 //! Python bindings for the line simplification algorithms in the [`geo`](https://crates.io/crates/geo) crate.
 
-use geo::{
-    Coord, LineString, Simplify, SimplifyIdx, SimplifyVw, SimplifyVwIdx, SimplifyVwPreserve,
-};
+use geo::{Coord, LineString, Simplify, SimplifyVw, SimplifyVwPreserve};
 use numpy::ndarray::Array2;
 use numpy::{IntoPyArray, PyUntypedArray};
 use pyo3::buffer::PyBuffer;
